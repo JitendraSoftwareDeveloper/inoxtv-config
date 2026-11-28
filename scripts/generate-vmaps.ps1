@@ -3,7 +3,6 @@
 #   powershell -NoProfile -File scripts/generate-vmaps.ps1                        # mobile 10 min, TV 15 min
 #   powershell -NoProfile -File scripts/generate-vmaps.ps1 -IntervalMobileMin 5 -IntervalTvMin 10
 #   powershell -NoProfile -File scripts/generate-vmaps.ps1 -MaxHours 24
-#   powershell -NoProfile -File scripts/generate-vmaps.ps1 -TestIntervalMin 1 -TestCeilingMin 60
 #
 # Output (project root, then copy to inoxtv-config):
 #   vmap-mobile.xml        release, mobile ad unit,  plain description_url
@@ -19,19 +18,15 @@
 # A hand-edited file is also how the committed copies ended up unsorted, with duplicate offsets
 # and gaps - regenerate instead of patching.
 #
-# The test files use their own short cadence (TestIntervalMin, default 1 min, one hour of
-# breaks) so a debug build reaches the first mid-roll within a minute of playback, and each
-# break's AdTagURI carries the vpos of that break: IMA labels the breaks it fetches, and a
-# tag that ignores vpos answers an empty <VAST/> for every mid-roll.
+# The test files use the SAME cadence and ceiling as the release file of their platform: debug
+# must break where production breaks, and only the ad unit differs (Google sample vs this
+# account). Every break's AdTagURI carries the vpos of that break: IMA labels the breaks it
+# fetches, and a tag that ignores vpos answers an empty <VAST/> for every mid-roll.
 [CmdletBinding()]
 param(
     [int]$IntervalMobileMin = 10,
     [int]$IntervalTvMin = 10,
     [int]$MaxHours = 24,
-    # Test files only: a 10-minute first break cannot be reached while testing, so debug builds
-    # get their own short cadence and a one-hour schedule (60 breaks, still a small file).
-    [int]$TestIntervalMin = 1,
-    [int]$TestCeilingMin = 60,
     [string]$OutDir = "./"
 )
 
@@ -109,10 +104,10 @@ function New-Vmap([string]$file, [string]$mode, [int]$stepMin, [int]$ceilingMin)
 }
 
 Write-Host "mobile interval: ${IntervalMobileMin} min | TV interval: ${IntervalTvMin} min | ceiling: ${MaxHours}h"
-Write-Host "test interval: ${TestIntervalMin} min | test ceiling: ${TestCeilingMin} min (debug only)"
+Write-Host 'test files share their platform cadence; only the ad unit differs'
 New-Vmap 'vmap-mobile.xml'      'mob'   $IntervalMobileMin ($MaxHours * 60)
 New-Vmap 'vmap-tv.xml'          'tv'    $IntervalTvMin     ($MaxHours * 60)
 New-Vmap 'vmap-tv-npa.xml'      'tvnpa' $IntervalTvMin     ($MaxHours * 60)
-New-Vmap 'vmap-mobile-test.xml' 'test'  $TestIntervalMin   $TestCeilingMin
-New-Vmap 'vmap-tv-test.xml'     'test'  $TestIntervalMin   $TestCeilingMin
+New-Vmap 'vmap-mobile-test.xml' 'test'  $IntervalMobileMin ($MaxHours * 60)
+New-Vmap 'vmap-tv-test.xml'     'test'  $IntervalTvMin     ($MaxHours * 60)
 Write-Host 'done. copy the five files to inoxtv-config and push.'
