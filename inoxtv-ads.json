@@ -291,7 +291,7 @@
         "format": "Interstitial",
         "phase": 1,
         "enabled": false,
-        "max_per_session": 500,
+        "max_per_session": 5,
         "adx": {
           "enabled": true,
           "live": "/22853635592/Inoxtv-app-Ad-Units/INX_MOB_INT_FULLSCREEN_EXIT",
@@ -309,7 +309,7 @@
         "format": "Interstitial",
         "phase": 2,
         "enabled": false,
-        "max_per_session": 500,
+        "max_per_session": 5,
         "adx": {
           "enabled": true,
           "live": "/22853635592/Inoxtv-app-Ad-Units/INX_MOB_INT_SECTION_SWITCH",
@@ -416,7 +416,7 @@
   },
   "tv": {
     "master_enabled": true,
-    "debug_ads_enabled": true,
+    "debug_ads_enabled": false,
     "reward_gates": "movies,shows,search,record,addplaylist,theme",
     "reward_unlock_minutes": 60,
     "video": {
