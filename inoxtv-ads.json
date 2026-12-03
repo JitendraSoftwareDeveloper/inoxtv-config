@@ -437,8 +437,8 @@
         "vmap_url_npa": "https://jitendrasoftwaredeveloper.github.io/inoxtv-config/vmap-tv-npa.xml",
         "every_n": 1
       },
-      "preload_timeout_ms": 12000,
-      "media_load_timeout_ms": 8000,
+      "preload_timeout_ms": 30000,
+      "media_load_timeout_ms": 30000,
       "max_bitrate_kbps": 0
     },
     "slots": {
