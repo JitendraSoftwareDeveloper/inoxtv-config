@@ -1,9 +1,9 @@
 {
-  "minVersionCode": 10100,
-  "minVersionName": "1.1.0",
+  "minVersionCode": 10101,
+  "minVersionName": "1.1.1",
   "updateUrl": "market://details?id=in.inoxtv.mobile",
   "updateUrlTv": "market://details?id=in.inoxtv.tv",
   "updateUrlFallback": "https://inoxtv.com",
-  "message": "Please Update with 1.1.0, Inhancing App Security, Too Frequently Update may comes.",
+  "message": "Please Update with 1.1.1, enhancing App Security, Too Frequently Update may comes.",
   "enabled": true
 }
