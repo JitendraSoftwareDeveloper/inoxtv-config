@@ -237,7 +237,7 @@
         "enabled": true,
         "tag": "https://pubads.g.doubleclick.net/gampad/live/ads?iu=/22853635592/VideoAds/VideoAdsMobile&description_url=https://inoxtv.com/watch/live-tv/&tfcd=0&npa=0&sz=400x300%7C640x480%7C1280x720%7C1920x1080&gdfp_req=1&unviewed_position_start=1&output=vast&env=vp&impl=s&plcmt=1&vpmute=0&vpa=auto&vpos=preroll&correlator=",
         "test_tag": "https://pubads.g.doubleclick.net/gampad/ads?sz=640x480&iu=/124319096/external/single_ad_samples&ciu_szs=300x250&impl=s&gdfp_req=1&env=vp&output=vast&unviewed_position_start=1&cust_params=deployment%3Ddevsite%26sample_ct%3Dlinear&correlator=",
-        "min_gap_s": 240,
+        "min_gap_s": 60,
         "every_n": 1
       },
       "vod": {
@@ -247,7 +247,7 @@
         "every_n": 1
       },
       "preload_timeout_ms": 12000,
-      "media_load_timeout_ms": 8000,
+      "media_load_timeout_ms": 12000,
       "max_bitrate_kbps": 0
     },
     "slots": {
@@ -273,7 +273,7 @@
         "format": "App Open",
         "phase": 1,
         "enabled": true,
-        "min_interval_s": 240,
+        "min_interval_s": 60,
         "adx": {
           "enabled": true,
           "live": "/22853635592/Inoxtv-app-Ad-Units/INX_MOB_APPOPEN_RESUME",
@@ -427,7 +427,7 @@
         "enabled": true,
         "tag": "https://pubads.g.doubleclick.net/gampad/live/ads?iu=/22853635592/VideoAds/videoadstv&description_url=https%3A%2F%2Finoxtv.com%2Fwatch%2Flive-tv%2F&tfcd=0&npa=0&sz=400x300%7C640x480%7C1280x720%7C1920x1080&gdfp_req=1&unviewed_position_start=1&output=vast&env=vp&impl=s&plcmt=1&vpmute=0&vpa=auto&vpos=preroll&correlator=",
         "test_tag": "https://pubads.g.doubleclick.net/gampad/ads?sz=640x480&iu=/124319096/external/single_ad_samples&ciu_szs=300x250&impl=s&gdfp_req=1&env=vp&output=vast&unviewed_position_start=1&cust_params=deployment%3Ddevsite%26sample_ct%3Dlinear&correlator=",
-        "min_gap_s": 240,
+        "min_gap_s": 60,
         "every_n": 1
       },
       "vod": {
