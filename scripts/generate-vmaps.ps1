@@ -51,7 +51,7 @@ function Get-MobTag([string]$vpos) {
     "https://pubads.g.doubleclick.net/gampad/ads?iu=/22853635592/VideoAds/VideoAdsMobile&description_url=$DESC_MOBILE&tfcd=0&npa=0&sz=$SZ_MOBILE&gdfp_req=1&unviewed_position_start=1&output=vast&env=vp&impl=s&plcmt=1&vpmute=0&vpa=auto&vpos=$vpos&correlator="
 }
 function Get-TvTag([string]$vpos, [string]$npa) {
-    "https://pubads.g.doubleclick.net/gampad/ads?iu=/22853635592/VideoAds/videoadstv&description_url=$DESC_TV&tfcd=0&npa=$npa&sz=$SZ_TV&gdfp_req=1&unviewed_position_start=1&output=vast&env=vp&impl=s&plcmt=1&vpmute=0&vpa=auto&vpos=$vpos&correlator="
+    "https://pubads.g.doubleclick.net/gampad/ads?iu=/22853635592/VideoAds/VideoAdsCTV&description_url=$DESC_TV&tfcd=0&npa=$npa&sz=$SZ_TV&gdfp_req=1&unviewed_position_start=1&output=vast&env=vp&impl=s&plcmt=1&vpmute=0&vpa=auto&vpos=$vpos&correlator="
 }
 
 function Get-TestTag([string]$vpos) {
