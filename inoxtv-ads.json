@@ -235,7 +235,7 @@
       "_note": "IMA/VAST video ads for this app. Release uses tag/vmap_url; a debug build uses test_tag/test_vmap_url and can NEVER fall through to the live values (a test value must not contain iu=/22853635592/). Live tags must be https://pubads.g.doubleclick.net/... with this account's iu. VMAP addresses may be any http(s) URL on any host. every_n: 1 = ad on every play, 2 = every 2nd, 0 = never. min_gap_s starts when an ad actually PLAYED.",
       "live_preroll": {
         "enabled": true,
-        "tag": "https://pubads.g.doubleclick.net/gampad/live/ads?iu=/22853635592/VideoAds/VideoAdsMobile&description_url=https://inoxtv.com/watch/live-tv/&tfcd=0&npa=0&sz=400x300%7C640x480%7C1280x720%7C1920x1080&gdfp_req=1&unviewed_position_start=1&output=vast&env=vp&impl=s&plcmt=1&vpmute=0&vpa=auto&vpos=preroll&correlator=",
+        "tag": "https://pubads.g.doubleclick.net/gampad/live/ads?iu=/22853635592/VideoAdsMobile&description_url=https://inoxtv.com/watch/live-tv/&tfcd=0&npa=0&sz=400x300%7C640x480%7C1280x720%7C1920x1080&gdfp_req=1&unviewed_position_start=1&output=vast&env=vp&impl=s&plcmt=1&vpmute=0&vpa=auto&vpos=preroll&correlator=",
         "test_tag": "https://pubads.g.doubleclick.net/gampad/ads?sz=640x480&iu=/124319096/external/single_ad_samples&ciu_szs=300x250&impl=s&gdfp_req=1&env=vp&output=vast&unviewed_position_start=1&cust_params=deployment%3Ddevsite%26sample_ct%3Dlinear&correlator=",
         "min_gap_s": 60,
         "every_n": 1
