@@ -213,7 +213,7 @@
     "adx": {
       "master_enabled": true,
       "debug_ads_enabled": true,
-      "allow_test_units_in_release": false
+      "allow_test_units_in_release": true
     },
     "admob": {
       "master_enabled": true,
